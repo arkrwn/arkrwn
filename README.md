@@ -7,7 +7,8 @@
 <div align="center">
   <a href="https://github.com/arkrwn?tab=followers"><img height="28" src="https://img.shields.io/github/followers/arkrwn?style=for-the-badge&label=followers&color=5B8CFF&labelColor=0B1020&logo=github&logoColor=white" alt="followers" /></a>
   <img height="28" src="https://komarev.com/ghpvc/?username=arkrwn&label=visitors&color=38E1C6&style=for-the-badge" alt="visitors" />
-  <img height="28" src="https://img.shields.io/badge/open%20to-collaboration-6FE7D2?style=for-the-badge&labelColor=0B1020" alt="open to collaboration" />
+  <a href="https://trakteer.id/arkrwn/tip"><img height="28" src="https://img.shields.io/badge/Trakteer-Support-E91E63?style=for-the-badge&amp;labelColor=0B1020" alt="Support on Trakteer" /></a>
+  <a href="https://sociabuzz.com/arkrwn/give"><img height="28" src="https://img.shields.io/badge/SociaBuzz-Support-18864B?style=for-the-badge&amp;labelColor=0B1020" alt="Support on SociaBuzz" /></a>
 </div>
 
 
@@ -51,7 +52,7 @@ security architecture and threat modeling - controls that scale with the product
 
 **🧱 Engineering**
 
-python & bash tooling, linux administration, code review, and automating the boring parts of security work.
+Rust, Python & Bash tooling, linux administration, code review, and automating the boring parts of security work.
 
 </td>
 </tr>
@@ -80,14 +81,15 @@ python & bash tooling, linux administration, code review, and automating the bor
 
 | Project | What It Is | Stack |
 |---|---|---|
+| **[arkgate](https://github.com/arkrwn/arkgate)** | WAF and API gateway project | `rust` |
+| **[cofferak](https://github.com/arkrwn/cofferak)** | self-hosted secrets and credentials vault | `rust` |
+| **[Karakter Indonesia 3D](https://github.com/arkrwn/karakter-indonesia-3D)** | modular Indonesian 3D characters and interactive studio | `glTF` `three.js` |
+| **[lauren](https://github.com/arkrwn/lauren)** | self-hosted personal AI assistant | `rust` |
 | **[memoryos](https://github.com/arkrwn/memoryos)** | Rust workspace kept in sync with upstream | `rust` |
-| **[mikavt](https://github.com/arkrwn/mikavt)** | small Rust tool, still growing | `rust` |
-| **[FullstakFastAPI](https://github.com/arkrwn/FullstakFastAPI)** | FastAPI + admin panel + MongoDB starter | `python` `mongo` |
-| **[django-DefectDojo](https://github.com/arkrwn/django-DefectDojo)** | vulnerability management platform, synced with `DefectDojo/django-DefectDojo` | `python` |
-| **arkrwn-scripts** *(private)* | my toolbox: secret scanners, PoC collection, small utilities | `python` `bash` |
-| **ejentiks** *(private)* | private Rust project, in progress | `rust` |
-
-<sub>Some things stay private - happy to talk about them over tea.</sub>
+| **[NGINX2Root-CVE-2026-123007](https://github.com/arkrwn/NGINX2Root-CVE-2026-123007)** | security research notes | — |
+| **[nyanyi](https://github.com/arkrwn/nyanyi)** | native macOS synchronized lyrics overlay | `swift` |
+| **[arkmotion-skill](https://github.com/arkrwn/arkmotion-skill)** | cross-agent character animation production skill | `javascript` `three.js` `remotion` |
+| **[PoC-CVE-2026-114938-CrashLeak](https://github.com/arkrwn/PoC-CVE-2026-114938-CrashLeak)** | vulnerability research notes | — |
 
 ---
 
